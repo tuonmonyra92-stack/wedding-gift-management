@@ -1,0 +1,10 @@
+node_modules/
+data/
+.env
+*.log
+.wrangler/
+cloudflare/public/
+QR.jpg
+*.db
+*.sqlite
+*.sqlite3
